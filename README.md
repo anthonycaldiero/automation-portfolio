@@ -11,4 +11,4 @@ Sanitized, runnable samples of the patterns I use in production to run content, 
 ## Stack
 Node.js · Playwright/Puppeteer · REST/GraphQL APIs · multi-provider LLM routing · RAG & agent tool-calls · n8n/Make · self-healing monitors
 
-📩 antcaldiero@gmail.com · Clark, NJ · open to remote automation / growth / AI-ops roles
+📩 antcaldieropb@gmail.com · New York, NY · open to remote / NYC automation, growth and AI-ops roles · case study: [the AI agent that ran my job search](https://demo.botbuiltagency.com/job-agent/)
